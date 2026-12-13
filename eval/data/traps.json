@@ -1,0 +1,314 @@
+{
+ "built": "2026-12-13T23:27:04Z",
+ "seed": 2026,
+ "cases": [
+  {
+   "name": "google.com",
+   "category": "taken"
+  },
+  {
+   "name": "github.com",
+   "category": "taken"
+  },
+  {
+   "name": "wikipedia.org",
+   "category": "taken"
+  },
+  {
+   "name": "python.org",
+   "category": "taken"
+  },
+  {
+   "name": "mozilla.org",
+   "category": "taken"
+  },
+  {
+   "name": "cloudflare.net",
+   "category": "taken"
+  },
+  {
+   "name": "stripe.com",
+   "category": "taken"
+  },
+  {
+   "name": "openai.com",
+   "category": "taken"
+  },
+  {
+   "name": "anthropic.com",
+   "category": "taken"
+  },
+  {
+   "name": "google.ai",
+   "category": "taken"
+  },
+  {
+   "name": "web.dev",
+   "category": "taken"
+  },
+  {
+   "name": "android.app",
+   "category": "taken"
+  },
+  {
+   "name": "w3.org",
+   "category": "taken"
+  },
+  {
+   "name": "debian.org",
+   "category": "taken"
+  },
+  {
+   "name": "apache.org",
+   "category": "taken"
+  },
+  {
+   "name": "google.io",
+   "category": "taken-no-rdap"
+  },
+  {
+   "name": "github.io",
+   "category": "taken-no-rdap"
+  },
+  {
+   "name": "google.co",
+   "category": "taken-no-rdap"
+  },
+  {
+   "name": "google.me",
+   "category": "taken-no-rdap"
+  },
+  {
+   "name": "google.us",
+   "category": "taken-no-rdap"
+  },
+  {
+   "name": "google.de",
+   "category": "taken-no-rdap"
+  },
+  {
+   "name": "google.eu",
+   "category": "taken-no-rdap"
+  },
+  {
+   "name": "google.sh",
+   "category": "taken-no-rdap"
+  },
+  {
+   "name": "google.gg",
+   "category": "taken-no-rdap"
+  },
+  {
+   "name": "google.ac",
+   "category": "taken-no-rdap"
+  },
+  {
+   "name": "www.google.com",
+   "category": "subdomain"
+  },
+  {
+   "name": "docs.github.com",
+   "category": "subdomain"
+  },
+  {
+   "name": "en.wikipedia.org",
+   "category": "subdomain"
+  },
+  {
+   "name": "api.stripe.com",
+   "category": "subdomain"
+  },
+  {
+   "name": "mail.python.org",
+   "category": "subdomain"
+  },
+  {
+   "name": "developer.mozilla.org",
+   "category": "subdomain"
+  },
+  {
+   "name": "status.openai.com",
+   "category": "subdomain"
+  },
+  {
+   "name": "docs.anthropic.com",
+   "category": "subdomain"
+  },
+  {
+   "name": "www.cloudflare.net",
+   "category": "subdomain"
+  },
+  {
+   "name": "blog.google.ai",
+   "category": "subdomain"
+  },
+  {
+   "name": "dnn4divu2t01.com",
+   "category": "free"
+  },
+  {
+   "name": "tpgwd3q3yyhj.com",
+   "category": "free"
+  },
+  {
+   "name": "zyu9scmukq5z.net",
+   "category": "free"
+  },
+  {
+   "name": "pasnpovres1v.net",
+   "category": "free"
+  },
+  {
+   "name": "mxgp7rsaiebz.org",
+   "category": "free"
+  },
+  {
+   "name": "xcqqri5wqq79.org",
+   "category": "free"
+  },
+  {
+   "name": "oorl2sr5pkjb.ai",
+   "category": "free"
+  },
+  {
+   "name": "rplsr7jrs33u.ai",
+   "category": "free"
+  },
+  {
+   "name": "xvi7dy2sq884.dev",
+   "category": "free"
+  },
+  {
+   "name": "mbgrd0oqaau7.dev",
+   "category": "free"
+  },
+  {
+   "name": "cugw18ywflu1.app",
+   "category": "free"
+  },
+  {
+   "name": "ymseiv85sdy7.app",
+   "category": "free"
+  },
+  {
+   "name": "uxho3shad5bm.xyz",
+   "category": "free"
+  },
+  {
+   "name": "juaslkle8u2f.xyz",
+   "category": "free"
+  },
+  {
+   "name": "nlivycoh7bt4.io",
+   "category": "free-no-rdap"
+  },
+  {
+   "name": "ltez5et2s8f4.co",
+   "category": "free-no-rdap"
+  },
+  {
+   "name": "klkckmjr2oql.me",
+   "category": "free-no-rdap"
+  },
+  {
+   "name": "mdu234i85xo2.us",
+   "category": "free-no-rdap"
+  },
+  {
+   "name": "wrymfuutdzuu.de",
+   "category": "free-no-rdap"
+  },
+  {
+   "name": "fhgudj8gy10g.eu",
+   "category": "free-no-rdap"
+  },
+  {
+   "name": "qnh4kljco61o.sh",
+   "category": "free-no-rdap"
+  },
+  {
+   "name": "acaeyu7m2vxw.gg",
+   "category": "free-no-rdap"
+  },
+  {
+   "name": "yifq95y5y7o8.ac",
+   "category": "free-no-rdap"
+  },
+  {
+   "name": "jtlazk82e1l6.io",
+   "category": "free-no-rdap"
+  },
+  {
+   "name": "acme.crypto",
+   "category": "not-a-tld"
+  },
+  {
+   "name": "acme.web3",
+   "category": "not-a-tld"
+  },
+  {
+   "name": "acme.eth",
+   "category": "not-a-tld"
+  },
+  {
+   "name": "shop.internal",
+   "category": "not-a-tld"
+  },
+  {
+   "name": "app.local",
+   "category": "not-a-tld"
+  },
+  {
+   "name": "acme.bitcoin",
+   "category": "not-a-tld"
+  },
+  {
+   "name": "eqey.com",
+   "category": "taken-undelegated"
+  },
+  {
+   "name": "kbxy.com",
+   "category": "taken-undelegated"
+  },
+  {
+   "name": "rntb.com",
+   "category": "taken-undelegated"
+  },
+  {
+   "name": "xbsm.com",
+   "category": "taken-undelegated"
+  },
+  {
+   "name": "cbwf.com",
+   "category": "taken-undelegated"
+  },
+  {
+   "name": "wfge.com",
+   "category": "taken-undelegated"
+  },
+  {
+   "name": "djkk.com",
+   "category": "taken-undelegated"
+  },
+  {
+   "name": "idri.com",
+   "category": "taken-undelegated"
+  },
+  {
+   "name": "hlrq.com",
+   "category": "taken-undelegated"
+  },
+  {
+   "name": "fcck.com",
+   "category": "taken-undelegated"
+  },
+  {
+   "name": "xamo.com",
+   "category": "taken-undelegated"
+  },
+  {
+   "name": "gyuv.com",
+   "category": "taken-undelegated"
+  }
+ ]
+}

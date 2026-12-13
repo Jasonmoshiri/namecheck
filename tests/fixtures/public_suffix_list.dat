@@ -1,0 +1,43 @@
+// A small slice of the Public Suffix List (https://publicsuffix.org), for the tests.
+
+// ===BEGIN ICANN DOMAINS===
+
+com
+net
+org
+io
+com.io
+ai
+dev
+app
+co
+com.co
+de
+eu
+be
+be2
+gg
+co.gg
+cn
+com.cn
+at
+co.at
+ch
+uk
+co.uk
+ac.uk
+jp
+// ck : wildcard with one exception
+*.ck
+!www.ck
+wild
+// Russia, in Cyrillic
+рф
+
+// ===END ICANN DOMAINS===
+// ===BEGIN PRIVATE DOMAINS===
+
+github.io
+blogspot.com
+
+// ===END PRIVATE DOMAINS===

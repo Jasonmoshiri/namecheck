@@ -1,0 +1,700 @@
+{
+ "run": "2026-12-13T23:31:44Z",
+ "seconds": 259.8,
+ "set_built": "2026-12-13T23:27:04Z",
+ "rows": [
+  {
+   "name": "google.com",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for google.com",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "github.com",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for github.com",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "wikipedia.org",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for wikipedia.org",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "python.org",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for python.org",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "mozilla.org",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for mozilla.org",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "cloudflare.net",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for cloudflare.net",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "stripe.com",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for stripe.com",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "openai.com",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for openai.com",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "anthropic.com",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for anthropic.com",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "google.ai",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for google.ai",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "web.dev",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for web.dev",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "android.app",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for android.app",
+   "dns": "taken",
+   "rdap.org": "no answer",
+   "namecheck": "taken"
+  },
+  {
+   "name": "w3.org",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for w3.org",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "debian.org",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for debian.org",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "apache.org",
+   "category": "taken",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for apache.org",
+   "dns": "taken",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "google.io",
+   "category": "taken-no-rdap",
+   "truth": "taken",
+   "truth_from": "registry WHOIS whois.nic.io: found",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "github.io",
+   "category": "taken-no-rdap",
+   "truth": "taken",
+   "truth_from": "registry WHOIS whois.nic.io: found",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "google.co",
+   "category": "taken-no-rdap",
+   "truth": "taken",
+   "truth_from": "registry WHOIS whois.registry.co: found",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "google.me",
+   "category": "taken-no-rdap",
+   "truth": "taken",
+   "truth_from": "registry WHOIS whois.nic.me: found",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "google.us",
+   "category": "taken-no-rdap",
+   "truth": "taken",
+   "truth_from": "registry WHOIS whois.nic.us: found",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "google.de",
+   "category": "taken-no-rdap",
+   "truth": "taken",
+   "truth_from": "registry WHOIS whois.denic.de: found",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "google.eu",
+   "category": "taken-no-rdap",
+   "truth": "taken",
+   "truth_from": "registry WHOIS whois.eu: found",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "google.sh",
+   "category": "taken-no-rdap",
+   "truth": "taken",
+   "truth_from": "registry WHOIS whois.nic.sh: found",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "google.gg",
+   "category": "taken-no-rdap",
+   "truth": "taken",
+   "truth_from": "registry WHOIS whois.gg: found",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "google.ac",
+   "category": "taken-no-rdap",
+   "truth": "taken",
+   "truth_from": "registry WHOIS whois.nic.ac: found",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "www.google.com",
+   "category": "subdomain",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for google.com",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "docs.github.com",
+   "category": "subdomain",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for github.com",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "en.wikipedia.org",
+   "category": "subdomain",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for wikipedia.org",
+   "dns": "taken",
+   "rdap.org": "no answer",
+   "namecheck": "taken"
+  },
+  {
+   "name": "api.stripe.com",
+   "category": "subdomain",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for stripe.com",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "mail.python.org",
+   "category": "subdomain",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for python.org",
+   "dns": "taken",
+   "rdap.org": "no answer",
+   "namecheck": "taken"
+  },
+  {
+   "name": "developer.mozilla.org",
+   "category": "subdomain",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for mozilla.org",
+   "dns": "taken",
+   "rdap.org": "no answer",
+   "namecheck": "taken"
+  },
+  {
+   "name": "status.openai.com",
+   "category": "subdomain",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for openai.com",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "docs.anthropic.com",
+   "category": "subdomain",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for anthropic.com",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "www.cloudflare.net",
+   "category": "subdomain",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for cloudflare.net",
+   "dns": "taken",
+   "rdap.org": "free",
+   "namecheck": "taken"
+  },
+  {
+   "name": "blog.google.ai",
+   "category": "subdomain",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for google.ai",
+   "dns": "free",
+   "rdap.org": "no answer",
+   "namecheck": "taken"
+  },
+  {
+   "name": "dnn4divu2t01.com",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for dnn4divu2t01.com",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "tpgwd3q3yyhj.com",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for tpgwd3q3yyhj.com",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "zyu9scmukq5z.net",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for zyu9scmukq5z.net",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "pasnpovres1v.net",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for pasnpovres1v.net",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "mxgp7rsaiebz.org",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for mxgp7rsaiebz.org",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "xcqqri5wqq79.org",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for xcqqri5wqq79.org",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "oorl2sr5pkjb.ai",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for oorl2sr5pkjb.ai",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "rplsr7jrs33u.ai",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for rplsr7jrs33u.ai",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "xvi7dy2sq884.dev",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for xvi7dy2sq884.dev",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "mbgrd0oqaau7.dev",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for mbgrd0oqaau7.dev",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "cugw18ywflu1.app",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for cugw18ywflu1.app",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "ymseiv85sdy7.app",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for ymseiv85sdy7.app",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "uxho3shad5bm.xyz",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for uxho3shad5bm.xyz",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "juaslkle8u2f.xyz",
+   "category": "free",
+   "truth": "free",
+   "truth_from": "registry RDAP 404 for juaslkle8u2f.xyz",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "nlivycoh7bt4.io",
+   "category": "free-no-rdap",
+   "truth": "free",
+   "truth_from": "registry WHOIS whois.nic.io: not_found",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "ltez5et2s8f4.co",
+   "category": "free-no-rdap",
+   "truth": "free",
+   "truth_from": "registry WHOIS whois.registry.co: not_found",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "klkckmjr2oql.me",
+   "category": "free-no-rdap",
+   "truth": "free",
+   "truth_from": "registry WHOIS whois.nic.me: not_found",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "mdu234i85xo2.us",
+   "category": "free-no-rdap",
+   "truth": "free",
+   "truth_from": "registry WHOIS whois.nic.us: not_found",
+   "dns": "free",
+   "rdap.org": "no answer",
+   "namecheck": "free"
+  },
+  {
+   "name": "wrymfuutdzuu.de",
+   "category": "free-no-rdap",
+   "truth": "free",
+   "truth_from": "registry WHOIS whois.denic.de: not_found",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "fhgudj8gy10g.eu",
+   "category": "free-no-rdap",
+   "truth": "free",
+   "truth_from": "registry WHOIS whois.eu: not_found",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "qnh4kljco61o.sh",
+   "category": "free-no-rdap",
+   "truth": "free",
+   "truth_from": "registry WHOIS whois.nic.sh: not_found",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "acaeyu7m2vxw.gg",
+   "category": "free-no-rdap",
+   "truth": "free",
+   "truth_from": "registry WHOIS whois.gg: not_found",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "yifq95y5y7o8.ac",
+   "category": "free-no-rdap",
+   "truth": "free",
+   "truth_from": "registry WHOIS whois.nic.ac: not_found",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "jtlazk82e1l6.io",
+   "category": "free-no-rdap",
+   "truth": "free",
+   "truth_from": "registry WHOIS whois.nic.io: not_found",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "free"
+  },
+  {
+   "name": "acme.crypto",
+   "category": "not-a-tld",
+   "truth": "invalid",
+   "truth_from": ".crypto is not in the root zone",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "invalid"
+  },
+  {
+   "name": "acme.web3",
+   "category": "not-a-tld",
+   "truth": "invalid",
+   "truth_from": ".web3 is not in the root zone",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "invalid"
+  },
+  {
+   "name": "acme.eth",
+   "category": "not-a-tld",
+   "truth": "invalid",
+   "truth_from": ".eth is not in the root zone",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "invalid"
+  },
+  {
+   "name": "shop.internal",
+   "category": "not-a-tld",
+   "truth": "invalid",
+   "truth_from": ".internal is not in the root zone",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "invalid"
+  },
+  {
+   "name": "app.local",
+   "category": "not-a-tld",
+   "truth": "invalid",
+   "truth_from": ".local is not in the root zone",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "invalid"
+  },
+  {
+   "name": "acme.bitcoin",
+   "category": "not-a-tld",
+   "truth": "invalid",
+   "truth_from": ".bitcoin is not in the root zone",
+   "dns": "free",
+   "rdap.org": "free",
+   "namecheck": "invalid"
+  },
+  {
+   "name": "eqey.com",
+   "category": "taken-undelegated",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for eqey.com",
+   "dns": "free",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "kbxy.com",
+   "category": "taken-undelegated",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for kbxy.com",
+   "dns": "free",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "rntb.com",
+   "category": "taken-undelegated",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for rntb.com",
+   "dns": "free",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "xbsm.com",
+   "category": "taken-undelegated",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for xbsm.com",
+   "dns": "free",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "cbwf.com",
+   "category": "taken-undelegated",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for cbwf.com",
+   "dns": "free",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "wfge.com",
+   "category": "taken-undelegated",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for wfge.com",
+   "dns": "free",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "djkk.com",
+   "category": "taken-undelegated",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for djkk.com",
+   "dns": "no answer",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "idri.com",
+   "category": "taken-undelegated",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for idri.com",
+   "dns": "free",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "hlrq.com",
+   "category": "taken-undelegated",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for hlrq.com",
+   "dns": "free",
+   "rdap.org": "no answer",
+   "namecheck": "taken"
+  },
+  {
+   "name": "fcck.com",
+   "category": "taken-undelegated",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for fcck.com",
+   "dns": "free",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "xamo.com",
+   "category": "taken-undelegated",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for xamo.com",
+   "dns": "free",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  },
+  {
+   "name": "gyuv.com",
+   "category": "taken-undelegated",
+   "truth": "taken",
+   "truth_from": "registry RDAP 200 for gyuv.com",
+   "dns": "free",
+   "rdap.org": "taken",
+   "namecheck": "taken"
+  }
+ ]
+}

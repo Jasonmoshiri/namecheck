@@ -1,0 +1,22 @@
+# Version 2026121300, Last Updated Sat Dec 13 07:07:01 2026 UTC
+COM
+NET
+ORG
+IO
+AI
+DEV
+APP
+CO
+DE
+EU
+BE
+BE2
+GG
+CN
+AT
+CH
+UK
+CK
+JP
+WILD
+XN--P1AI
