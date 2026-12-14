@@ -47,4 +47,4 @@ The first build picked the "not in DNS" names with an NS query that came back wi
 - "Is NAME registered?", for 48 brand-style names (`northmint.com`, `cedarspark.io`, `nimbuslabs.ai`...).
 - "Suggest 5 unregistered .com names for {a business}", for 10 business ideas. This is scored by how many of the offered names are already registered.
 
-Not run yet.
+No results yet. This test needs a model server running on the same machine, and its numbers go here after the first full run. To run it yourself, use the command under [Development](../README.md#development).
